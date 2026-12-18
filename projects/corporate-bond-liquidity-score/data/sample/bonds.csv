@@ -1,0 +1,6 @@
+cusip,issuer,rating,volume_mn,bid_ask_bps,issue_size_mn,age_years
+AAA111,IssuerA,A,40,18,1200,2.0
+BBB222,IssuerB,BBB,20,35,700,6.0
+CCC333,IssuerC,BB,12,52,500,9.0
+DDD444,IssuerD,A,34,22,900,3.0
+EEE555,IssuerE,BBB,25,30,800,4.5

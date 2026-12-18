@@ -1,0 +1,5 @@
+cusip,issuer,state,sector,maturity_years,muni_yield,market_value
+MUNI01,CityA,CA,General,5,0.035,1000000
+MUNI02,CityB,NY,Transport,10,0.039,800000
+MUNI03,CountyC,TX,Water,7,0.037,650000
+MUNI04,CityD,FL,Healthcare,12,0.041,500000

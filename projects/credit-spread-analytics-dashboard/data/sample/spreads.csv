@@ -1,0 +1,7 @@
+date,issuer,rating,spread_bps
+2026-01-01,IssuerA,BBB,150
+2026-01-02,IssuerA,BBB,155
+2026-01-01,IssuerB,A,108
+2026-01-02,IssuerB,A,112
+2026-01-01,IssuerC,BB,240
+2026-01-02,IssuerC,BB,255

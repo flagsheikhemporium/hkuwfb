@@ -1,0 +1,69 @@
+{
+  "formatVersion": 1,
+  "projects": [
+    {
+      "name": "Bond-Pricing-and-Yield-Curve-Toolkit",
+      "path": "projects/Bond-Pricing-and-Yield-Curve-Toolkit",
+      "source": "https://github.com/john-stromberg/Bond-Pricing-and-Yield-Curve-Toolkit",
+      "branch": "master",
+      "commit": "de81924a2c690adad2ff4f61293e28f0e54b71bf",
+      "tree": "d9dd7105645de67b8a27c750df9224e9f0052d8f"
+    },
+    {
+      "name": "municipal-bond-risk-explorer",
+      "path": "projects/municipal-bond-risk-explorer",
+      "source": "https://github.com/john-stromberg/municipal-bond-risk-explorer",
+      "branch": "main",
+      "commit": "64348e98e78e22ba0ecd974f81a0864c01fc1bb5",
+      "tree": "9d0a8fab28d6bc2acb97023f6a903c0112206172"
+    },
+    {
+      "name": "mbs-prepayment-model",
+      "path": "projects/mbs-prepayment-model",
+      "source": "https://github.com/john-stromberg/mbs-prepayment-model",
+      "branch": "main",
+      "commit": "438a766499bcc68f079ca4946cf885b584ec22df",
+      "tree": "3ad6d6a53cf9e4899421994d7fdfa5f44e13fec6"
+    },
+    {
+      "name": "fixed-income-immunization-engine",
+      "path": "projects/fixed-income-immunization-engine",
+      "source": "https://github.com/john-stromberg/fixed-income-immunization-engine",
+      "branch": "main",
+      "commit": "35fd6da2ab0e1a9e18a6688e48b24f21d87bf8d0",
+      "tree": "fe1f9877cc4418854589621a5b09cd8880ec2719"
+    },
+    {
+      "name": "corporate-bond-liquidity-score",
+      "path": "projects/corporate-bond-liquidity-score",
+      "source": "https://github.com/john-stromberg/corporate-bond-liquidity-score",
+      "branch": "main",
+      "commit": "90aa902862268462ffe105c280f65537c2d57f29",
+      "tree": "9f45444a6fbefc9c40e6bd7467408f841a15e792"
+    },
+    {
+      "name": "treasury-auction-analysis",
+      "path": "projects/treasury-auction-analysis",
+      "source": "https://github.com/john-stromberg/treasury-auction-analysis",
+      "branch": "main",
+      "commit": "86cfd686cbd6d7e626a60e057b5da71aa7c1b6b5",
+      "tree": "47c2f8815eb87f344c3fa5a26dde6efe68e92b5f"
+    },
+    {
+      "name": "credit-spread-analytics-dashboard",
+      "path": "projects/credit-spread-analytics-dashboard",
+      "source": "https://github.com/john-stromberg/credit-spread-analytics-dashboard",
+      "branch": "main",
+      "commit": "4a4b14bb4c6d8adce2dbf3bd4f73e3f9d74766cd",
+      "tree": "1d3a68d8e5a337cc0d33db4ca1df03ccf93766a7"
+    },
+    {
+      "name": "futures-forwards-carry-roll-analysis",
+      "path": "projects/futures-forwards-carry-roll-analysis",
+      "source": "https://github.com/john-stromberg/futures-forwards-carry-roll-analysis",
+      "branch": "main",
+      "commit": "4ed168b24cfcb75704189d91b68c2412aaa5d004",
+      "tree": "e09e3707860c098b640cb9bd81b1a3404e077162"
+    }
+  ]
+}
